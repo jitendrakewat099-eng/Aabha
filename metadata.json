@@ -1,0 +1,6 @@
+{
+  "name": "AABHA AI — Personal AI Assistant",
+  "description": "Smart, friendly Personal AI Assistant fluent in Hindi, Hinglish, and English with natural female Hindi voice, study & coding help, live weather/time, notes, permission-based memory, and phone controls.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
